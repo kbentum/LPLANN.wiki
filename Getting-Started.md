@@ -46,3 +46,16 @@ fc2.load_weights("weights.npz", "arr_3");
 ```
 
 ### Executing a forward pass of the network
+Template operations are wrapped in functions, and accept any of the LPLANN types. Each function call performs 
+the stated operations on the input Layer and stores values in the output Layer.
+```
+//Run operations
+conv2d_wrapper(input, conv1, true);
+pool_wrapper(conv1, pool1, true);
+conv2d_wrapper(pool1, conv2, true);
+pool_wrapper(conv2, pool2, true);
+fc_wrapper(pool2, fc1, true);
+relu_wrapper(fc1, fc1, true);
+fc_wrapper(fc1, fc2, true);
+relu_wrapper(fc2, fc2, true);
+```
