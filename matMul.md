@@ -8,8 +8,8 @@ To use OpenMP to parallelize operations, use `parMatMul()`.
 * `T* A ` - A pointer to a 2D array of elements
 * `T* B` - A pointer to a 2D array of elements
 * `int M` - The number of rows in A
-* `int M` - The number of columns in A and rows in B
-* `int M` - The number of columns in B
+* `int N` - The number of columns in A and rows in B
+* `int P` - The number of columns in B
 * `T* output` - A pointer to a 2D array to output
 
 
