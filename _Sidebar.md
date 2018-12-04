@@ -3,4 +3,4 @@
   * [Operations](https://github.com/kbentum/LPLANN/wiki/Operations)
     * [Convolution](https://github.com/kbentum/LPLANN/wiki/Convolution)
     * [Pool](https://github.com/kbentum/LPLANN/wiki/Pool)
-    * [Matrix Operations](https://github.com/kbentum/LPLANN/wiki/matrixOperations)
+    * [Matrix Operations](https://github.com/kbentum/LPLANN/wiki/Matrix-Operations)
