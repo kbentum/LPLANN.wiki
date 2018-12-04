@@ -4,7 +4,7 @@ NOTE: Vector as used here is the mathematical term for a 1 dimensional array. Th
 
 To use OpenMP to parallelize operations, use `parMatVecMul()`.
 
-### `template <typename T> matVecMul(T* A, T* B, int M, int N, T* output)`
+### `template <typename T> void matVecMul(T* A, T* B, int M, int N, T* output)`
 
 ### Parameters:
 * `T* A ` - A pointer to a 2D array of elements
