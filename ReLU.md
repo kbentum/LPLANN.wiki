@@ -19,7 +19,7 @@ The function returns no value, but the values of `out_layer.output` are changed 
 ```
 std::vector<int> input_dimensions = {28,28,1};
 Input<float> input = input(input_dimensions, 10); 
-Layer<float> relu1( input_dimensions, ACTIVATION, std::vector<int>{2,2});  
+Layer<float> relu1( input_dimensions, ACTIVATION);  
 
 relu_wrapper(input, relu1); //Zeros out all negative values
 ```
