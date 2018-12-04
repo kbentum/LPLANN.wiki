@@ -23,9 +23,9 @@ std::vector<int> input_dimensions = {28,28,1};
 Input<float> input = input(input_dimensions, 10); 
 Layer<float> leaky1( input_dimensions, ACTIVATION);  
 
-relu_wrapper(input, leaky1, 1000); //Zeros out all negative values
+relu_wrapper(input, leaky1, 1000); //Divides all negative values by 1000
 ```
 If memory usage is a limiting factor, you can call the following to change values in place.
 ```
-relu_wrapper(input, input); //Zeros out all negative values
+relu_wrapper(input, input); //Default value for a is 10
 ```
