@@ -2,7 +2,7 @@
 
 Perform pooling on 2D input.
 
-## pool_wrapper(Layer& in_layer, Layer& out_layer, int pool_type)
+### `pool_wrapper(Layer& in_layer, Layer& out_layer, int pool_type)`
 This template performs MxN pooling on the input layer. M and N are defined in the `out_layer` object. Pooling can be by the maximum, average, or zero pooling (used for binary pooling).
 
 ### Parameters:
