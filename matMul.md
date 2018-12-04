@@ -2,7 +2,7 @@ Multiply two matrices, A and B. A must be MxN and B must be NxP in dimensions.
 
 To use OpenMP to parallelize operations, use `parMatMul()`.
 
-## `template <typename T> matMul(T* A, T* B, int M, int N, int P, T* output)`
+### `template <typename T> matMul(T* A, T* B, int M, int N, int P, T* output)`
 
 ### Parameters:
 * `T* A ` - A pointer to a 2D array of elements
