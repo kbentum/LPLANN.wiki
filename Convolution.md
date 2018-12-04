@@ -2,8 +2,8 @@
 
 Perform convolution on 2D input and 2D filter. Performs the convolution in place on an output pointer.
 
-### `conv2d_wrapper(Layer& in_layer, Layer& out_layer, int slice, bool bias)`
-### `conv2d_wrapper(Layer& in_layer, Layer& out_layer, bool bias)`
+### `void conv2d_wrapper(Layer& in_layer, Layer& out_layer, int slice, bool bias)`
+### `void conv2d_wrapper(Layer& in_layer, Layer& out_layer, bool bias)`
 This template function accepts two Layer objects and performs convolution using the filters contained in `out_layer`. 
 
 ### Parameters:
