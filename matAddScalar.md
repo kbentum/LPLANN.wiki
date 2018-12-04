@@ -1,6 +1,6 @@
 Add a scalar to a 2D matrix.
 
-### `template <typename T> matAddScalar(T* A, int M, int N, T scalar, T* output)`
+### `template <typename T> void matAddScalar(T* A, int M, int N, T scalar, T* output)`
 
 ### Parameters:
 * `T* A` - A pointer to a 2D array of elements
