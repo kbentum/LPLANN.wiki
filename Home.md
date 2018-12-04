@@ -1,3 +1,3 @@
 Low-Precision Linear Algebra for Neural Networks is a cross-platform library written in C++ used for implementing neural networks. The software allows users to set specific levels of precision for calculations. Low-precision calculations use advanced parallelization techniques (SIMD, SWAR) to run neural networks at faster rates than full-precision calculations. This library is lightweight enough to run on embedded systems, but also includes optimizations that would provide drastic speedups on a workstation.  LPLANN also serves as a testbed for novel low-precision neural network architectures.
 
-In it's current state, LPLANN does not include any function to train neural networks.
+In its current state, LPLANN does not include any function to train neural networks.
