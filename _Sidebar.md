@@ -3,5 +3,6 @@
   * [Operations](https://github.com/kbentum/LPLANN/wiki/Operations)
     * [Convolution](https://github.com/kbentum/LPLANN/wiki/Convolution)
     * [Pool](https://github.com/kbentum/LPLANN/wiki/Pool)
-    * [Matrix Operations](https://github.com/kbentum/LPLANN/wiki/Matrix-Operations)
+    * [Flatten](https://github.com/kbentum/LPLANN/wiki/Flatten)
+    * [FC](https://github.com/kbentum/LPLANN/wiki/FC)
     * [Activation](https://github.com/kbentum/LPLANN/wiki/Activation)
