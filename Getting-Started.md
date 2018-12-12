@@ -11,6 +11,8 @@ make
 This will create an executable `LPLANN/build/test/Test` which will run the accompanying demo code.
 Demo code requires OpenCV 3.0 and CMake 3.9 or higher.
 
+Aside from the demo code, LPLANN requires OpenMP to be installed.
+
 # Creating a network
 
 There are three steps to creating and executing a network. First, Layer objects are initialized and memory is allocated. Next, weights are loaded from memory. Last, functions to perform operations are called. 
