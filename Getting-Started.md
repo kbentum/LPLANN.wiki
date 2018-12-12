@@ -1,4 +1,15 @@
-# INSTALLATION SECTION
+# Installation
+LPLANN can be easily built using CMake. To build, simply clone the repository and build as follows:
+```
+git clone https://github.com/kbentum/LPLANN.git
+cd LPLANN
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make
+```
+This will create an executable `LPLANN/build/test/Test` which will run the accompanying demo code.
+Demo code requires OpenCV 3.0 and CMake 3.9 or higher.
 
 # Creating a network
 
